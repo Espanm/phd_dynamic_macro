@@ -1,0 +1,27 @@
+function [lhs, rhs] = dynamic_resid(y, x, params, steady_state)
+T = NaN(0, 1);
+lhs = NaN(11, 1);
+rhs = NaN(11, 1);
+lhs(1) = y(13);
+rhs(1) = y(12)*y(19);
+lhs(2) = y(13);
+rhs(2) = y(14)+params(22)*y(18);
+lhs(3) = y(15);
+rhs(3) = params(1)*y(14)/y(25);
+lhs(4) = params(22)/y(21);
+rhs(4) = y(12)-y(16)+params(22)*(1-params(3))*y(26)/y(32);
+lhs(5) = y(16);
+rhs(5) = (1-params(6))*params(23)+params(6)*(y(12)+params(22)*(1-params(3))*y(26)*y(33));
+lhs(6) = y(19);
+rhs(6) = (1-params(3))*y(8)+y(9)*(1-(1-params(3))*y(8));
+lhs(7) = y(17);
+rhs(7) = 1-y(19);
+lhs(8) = y(22);
+rhs(8) = y(18)/y(17);
+lhs(9) = log(y(12));
+rhs(9) = params(2)*log(y(1))+x(1);
+lhs(10) = y(20);
+rhs(10) = params(5)*y(22)^(1-params(4));
+lhs(11) = y(21);
+rhs(11) = params(5)*y(22)^(-params(4));
+end

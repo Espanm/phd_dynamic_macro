@@ -1,0 +1,191 @@
+Starting Dynare (version 6.5).
+Calling Dynare with arguments: none
+Starting preprocessing of the model file ... 
+Found 8 equation(s). 
+Evaluating expressions... 
+Computing static model derivatives (order 1). 
+Normalizing the static model... 
+Finding the optimal block decomposition of the static model... 
+6 block(s) found: 
+  5 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 3 equation(s) 
+                                 and 3 feedback variable(s). 
+Computing dynamic model derivatives (order 2). 
+Normalizing the dynamic model... 
+Finding the optimal block decomposition of the dynamic model... 
+4 block(s) found: 
+  3 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 3 equation(s) 
+                                 and 2 feedback variable(s). 
+Preprocessing completed. 
+Preprocessing time: 0h00m00s.
+
+
+Residuals of the static equations:
+Equation number 1: New Keynesian Phillips Curve eq. (22)        :       0.000000
+Equation number 2: Dynamic IS Curve eq. (23)                    :       0.000000
+Equation number 3: Interest Rate Rule eq. (26)                  :       0.000000
+Equation number 4: Definition natural rate of interest eq. (24) :       0.000000
+Equation number 5: Output gap and output                        :       0.000000
+Equation number 6: Natural output                               :       0.000000
+Equation number 7: Monetary policy shock                        :       0.000000
+Equation number 8: TFP shock                                    :       0.000000
+
+
+
+STEADY-STATE RESULTS:
+
+pi    		 0
+y_gap 		 0
+y     		 0
+y_nat 		 0
+r_nat 		 0
+i     		 0
+a     		 0
+nu    		 0
+
+EIGENVALUES:
+         Modulus             Real        Imaginary
+             0.5              0.5                0
+             0.9              0.9                0
+           1.155            1.123           0.2687
+           1.155            1.123          -0.2687
+
+There are 2 eigenvalue(s) larger than 1 in modulus for 2 forward-looking variable(s)
+The rank condition is verified.
+
+
+==== Method of Moments Estimation (SMM) ====
+
+
+
+Computing data moments. Note that NaN values in the moments (due to leads and lags or missing data) are replaced by the mean of the corresponding moment.
+Initial value of the moment objective function with  1.0 times identity weighting matrix: 0.0000 
+
+Time required to compute objective function once: 0.0910 seconds 
+
+---------------------------------------------------
+Simulated method of moments with
+  - centered moments (prefilter=1)
+  - optimizer (mode_compute=4): csminwel
+  - stochastic simulations with perturbation order: 1
+  - standard errors: numerical derivatives
+  - number of matched moments: 3
+  - number of parameters: 3
+
+Estimation stage 1
+  - identity weighting matrix
+-----------------
+f at the beginning of new iteration,         0.0000000080
+Predicted improvement:        0.000000000
+lambda =          1; f =            0.0000000
+lambda =     1.9332; f =            0.0000000
+lambda =     3.7372; f =            0.0000000
+lambda =     7.2247; f =            0.0000000
+lambda =     13.967; f =            0.0000000
+lambda =         27; f =            0.0000000
+lambda =     52.196; f =            0.0000000
+lambda =      100.9; f =            0.0000000
+lambda =     195.07; f =            0.0000000
+lambda =      377.1; f =            0.0000000
+lambda =        729; f =            0.0000000
+lambda =     1409.3; f =            0.0000000
+lambda =     2724.4; f =            0.0000000
+lambda =     5266.8; f =            0.0000000
+lambda =      10182; f =            0.0000000
+lambda =      19683; f =            0.0000000
+lambda =      38051; f =            0.0000000
+lambda =      73559; f =            0.0000000
+lambda =  1.422e+05; f =            0.0000000
+lambda =  2.749e+05; f =            0.0000000
+lambda = 5.3144e+05; f =            0.0000000
+lambda = 1.0274e+06; f =            0.0000000
+lambda = 1.9861e+06; f =            0.0000000
+Norm of dx  6.868e-10
+----
+Improvement on iteration 1 =        0.000000006
+improvement < crit termination
+
+Stage 1 Iteration 1: Value of minimized moment distance objective function: 0.0000000018.
+
+Computing standard errors using numerical derivatives of moments
+
+RESULTS FROM SMM ESTIMATION
+parameters
+         Estimate    s.d. t-stat
+
+phi_pi     1.5000  0.4467  3.3582 
+
+standard deviation of shocks
+         Estimate    s.d. t-stat
+
+eps_a      0.0057  0.0015  3.8800 
+eps_nu     0.0087  0.0073  1.1930 
+
+
+
+Comparison of matched data moments and model moments (SMM)
+Moment           Data      Model
+E[y*y]      0.0000778  0.0001154
+E[pi*pi]    0.0000047  0.0000225
+E[i*i]      0.0000269  0.0000330
+
+==== Method of Moments Estimation (SMM) Completed ====
+
+
+MODEL SUMMARY
+
+  Number of variables:         8
+  Number of stochastic shocks: 2
+  Number of state variables:   2
+  Number of jumpers:           2
+  Number of static variables:  4
+
+
+MATRIX OF COVARIANCE OF EXOGENOUS SHOCKS
+Variables       eps_a    eps_nu
+eps_a        0.000032  0.000000
+eps_nu       0.000000  0.000076
+
+POLICY AND TRANSITION FUNCTIONS
+                               y_gap              pi               i               y
+a(-1)                      -0.060951       -0.191985       -0.295596        0.614049
+nu(-1)                     -0.277029       -0.188343        0.182857       -0.277029
+eps_a                      -0.067723       -0.213317       -0.328440        0.682277
+eps_nu                     -0.554057       -0.376686        0.365714       -0.554057
+
+
+THEORETICAL MOMENTS
+VARIABLE         MEAN  STD. DEV.   VARIANCE
+y_gap          0.0000     0.0056     0.0000
+pi             0.0000     0.0047     0.0000
+i              0.0000     0.0056     0.0000
+y              0.0000     0.0105     0.0001
+
+
+
+VARIANCE DECOMPOSITION (in percent)
+          eps_a  eps_nu
+y_gap      2.44   97.56
+pi        34.93   65.07
+i         57.45   42.55
+y         71.74   28.26
+
+
+
+MATRIX OF CORRELATIONS
+Variables      y_gap       pi        i        y
+y_gap         1.0000   0.8891  -0.5259   0.3927
+pi            0.8891   1.0000  -0.0781  -0.0718
+i            -0.5259  -0.0781   1.0000  -0.9888
+y             0.3927  -0.0718  -0.9888   1.0000
+
+
+
+COEFFICIENTS OF AUTOCORRELATION
+Order          1       2       3       4       5
+y_gap     0.5098  0.2637  0.1397  0.0770  0.0449
+pi        0.6397  0.4456  0.3360  0.2699  0.2266
+i         0.7298  0.5717  0.4720  0.4035  0.3526
+y         0.7870  0.6518  0.5583  0.4884  0.4325
+Total computing time : 0h00m21s

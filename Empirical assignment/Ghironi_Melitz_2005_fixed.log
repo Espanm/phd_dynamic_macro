@@ -1,0 +1,134 @@
+Starting Dynare (version 6.5).
+Calling Dynare with arguments: none
+Starting preprocessing of the model file ... 
+Found 35 equation(s). 
+Evaluating expressions... 
+Computing static model derivatives (order 1). 
+Normalizing the static model... 
+Finding the optimal block decomposition of the static model... 
+8 block(s) found: 
+  7 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 25 equation(s) 
+                                 and 25 feedback variable(s). 
+Computing dynamic model derivatives (order 1). 
+Normalizing the dynamic model... 
+Finding the optimal block decomposition of the dynamic model... 
+6 block(s) found: 
+  5 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 25 equation(s) 
+                                 and 18 feedback variable(s). 
+Preprocessing completed. 
+Preprocessing time: 0h00m06s.
+Warning: Some of the parameters have no value (fx, fx_) when using steady. If these parameters are not initialized in a steadystate file or a steady_state_model-block, Dynare may not be able to solve the model. Note that simul, perfect_foresight_setup, and perfect_foresight_solver do not automatically call the steady state file.
+
+STEADY-STATE RESULTS:
+
+ztilded    		 1.858
+ztilded_   		 1.858
+ztildex    		 2.93843
+ztildex_   		 2.93843
+zx         		 1.5815
+zx_        		 1.5815
+w          		 3.14248
+w_         		 3.14248
+rhotilded  		 2.29537
+rhotilded_ 		 2.29537
+rhotildex  		 1.8868
+rhotildex_ 		 1.8868
+dtilde     		 0.113133
+dtilde_    		 0.113133
+dtilded    		 0.0870217
+dtilded_   		 0.0870217
+dtildex    		 0.124069
+dtildex_   		 0.124069
+Ne         		 0.192486
+Ne_        		 0.192486
+Nd         		 7.50695
+Nd_        		 7.50695
+Nx         		 1.57988
+Nx_        		 1.57988
+r          		 0.010101
+r_         		 0.010101
+vtilde     		 3.14248
+vtilde_    		 3.14248
+C          		 3.38688
+C_         		 3.38688
+Z          		 1
+Z_         		 1
+Q          		 1
+Qtilde     		 1
+TOL        		 1
+
+EIGENVALUES:
+         Modulus             Real        Imaginary
+       2.731e-17        2.731e-17                0
+       4.831e-17       -4.831e-17                0
+             0.9              0.9                0
+             0.9              0.9                0
+           0.958            0.958                0
+          0.9583           0.9583                0
+           1.054            1.054                0
+           1.057            1.057                0
+             Inf              Inf                0
+             Inf              Inf                0
+             Inf             -Inf                0
+             Inf             -Inf                0
+
+There are 6 eigenvalue(s) larger than 1 in modulus for 6 forward-looking variable(s)
+The rank condition is verified.
+
+
+MODEL SUMMARY
+
+  Number of variables:         35
+  Number of stochastic shocks: 2
+  Number of state variables:   6
+  Number of jumpers:           6
+  Number of static variables:  23
+
+
+MATRIX OF COVARIANCE OF EXOGENOUS SHOCKS
+Variables       eps_Z    eps_Z_
+eps_Z        0.000100  0.000000
+eps_Z_       0.000000  0.000000
+
+POLICY AND TRANSITION FUNCTIONS
+                                  log(Nd)              log(Nx)
+Constant                         2.015830             0.457349
+log(Ne(-1))                      0.025000            -0.002326
+log(Ne_(-1))                            0             0.003252
+log(Nd(-1))                      0.975000            -0.090729
+log(Nd_(-1))                            0             0.126836
+log(Z(-1))                              0             0.177842
+log(Z_(-1))                             0             0.126381
+eps_Z                                   0             0.197602
+eps_Z_                                  0             0.140423
+
+
+THEORETICAL MOMENTS
+VARIABLE         MEAN  STD. DEV.   VARIANCE
+log(Nd)        2.0158     0.0292     0.0008
+log(Nx)        0.4573     0.0039     0.0000
+
+
+
+VARIANCE DECOMPOSITION (in percent)
+            eps_Z  eps_Z_
+log(Nd)    100.00    0.00
+log(Nx)    100.00    0.00
+
+
+
+MATRIX OF CORRELATIONS
+Variables    log(Nd)  log(Nx)
+log(Nd)       1.0000  -0.1013
+log(Nx)      -0.1013   1.0000
+
+
+
+COEFFICIENTS OF AUTOCORRELATION
+Order           1       2       3       4       5
+log(Nd)    0.9978  0.9916  0.9822  0.9700  0.9554
+log(Nx)    0.8607  0.7369  0.6271  0.5298  0.4437
+Total computing time : 0h00m05s
+Note: warning(s) encountered in MATLAB/Octave code

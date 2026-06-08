@@ -1,0 +1,29 @@
+Starting Dynare (version 6.5).
+Calling Dynare with arguments: none
+Starting preprocessing of the model file ... 
+Found 35 equation(s). 
+Evaluating expressions... 
+Computing static model derivatives (order 1). 
+Normalizing the static model... 
+Finding the optimal block decomposition of the static model... 
+8 block(s) found: 
+  7 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 25 equation(s) 
+                                 and 25 feedback variable(s). 
+Computing dynamic model derivatives (order 1). 
+Normalizing the dynamic model... 
+Finding the optimal block decomposition of the dynamic model... 
+6 block(s) found: 
+  5 recursive block(s) and 1 simultaneous block(s). 
+  the largest simultaneous block has 25 equation(s) 
+                                 and 18 feedback variable(s). 
+Preprocessing completed. 
+Preprocessing time: 0h00m00s.
+Warning: Some of the parameters have no value (fx, fx_) when using steady. If these parameters are not initialized in a steadystate file or a steady_state_model-block, Dynare may not be able to solve the model. Note that simul, perfect_foresight_setup, and perfect_foresight_solver do not automatically call the steady state file.
+Warning: Identifier 'L' in the evaluated statement does not refer to the external function. In a future release, using an identifier different to how it is used in the file will not be supported.
+> In Ghironi_Melitz_2005_steadystate (line 41)
+In evaluate_steady_state_file (line 47)
+In evaluate_steady_state (line 275)
+In steady (line 112)
+In Ghironi_Melitz_2005.driver (line 855)
+In dynare (line 306)

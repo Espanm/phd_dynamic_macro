@@ -1,0 +1,22 @@
+function [lhs, rhs] = static_resid(y, x, params)
+T = NaN(5, 1);
+lhs = NaN(6, 1);
+rhs = NaN(6, 1);
+T(1) = exp(y(6))*y(4)^params(1);
+T(2) = y(5)^(1-params(1));
+T(3) = 1/y(2)*params(2);
+T(4) = exp(y(6))*params(1)*y(4)^(params(1)-1);
+T(5) = 1+T(2)*T(4)-params(3);
+lhs(1) = y(1);
+rhs(1) = y(2)+y(3);
+lhs(2) = y(1);
+rhs(2) = T(1)*T(2);
+lhs(3) = y(4);
+rhs(3) = y(3)+y(4)*(1-params(3));
+lhs(4) = 1/y(2);
+rhs(4) = T(3)*T(5);
+lhs(5) = y(2)*params(6)/(1-y(5));
+rhs(5) = y(1)*(1-params(1))/y(5);
+lhs(6) = y(6);
+rhs(6) = y(6)*params(4)+params(5)*x(1);
+end

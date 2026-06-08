@@ -1,0 +1,43 @@
+function [residual, T_order, T] = dynamic_resid(y, x, params, steady_state, T_order, T)
+if nargin < 6
+    T_order = -1;
+    T = NaN(36, 1);
+end
+[T_order, T] = Ghironi_Melitz_2005.sparse.dynamic_resid_tt(y, x, params, steady_state, T_order, T);
+residual = NaN(35, 1);
+    residual(1) = (1) - (y(56)*T(3)+T(5));
+    residual(2) = (1) - (y(57)*T(6)+T(8));
+    residual(3) = (y(44)) - (T(9)*y(42)/(y(66)*y(36)));
+    residual(4) = (y(45)) - (T(9)*y(43)/(y(67)*y(37)));
+    residual(5) = (y(46)) - (T(9)*params(6)*y(42)/(y(66)*y(38))/y(68));
+    residual(6) = (y(47)) - (y(68)*T(9)*params(6)*y(43)/(y(67)*y(39)));
+    residual(7) = (y(48)) - (y(50)+y(58)/y(56)*y(52));
+    residual(8) = (y(49)) - (y(51)+y(59)/y(57)*y(53));
+    residual(9) = (y(50)) - (T(3)*T(10)*y(64));
+    residual(10) = (y(51)) - (T(6)*T(10)*y(65));
+    residual(11) = (y(62)) - (y(42)*params(9)/y(66));
+    residual(12) = (y(63)) - (y(43)*params(10)/y(67));
+    residual(13) = (y(52)) - (y(42)*params(11)/y(66)*T(11));
+    residual(14) = (y(53)) - (T(11)*y(43)*params(12)/y(67));
+    residual(15) = (y(58)/y(56)) - ((params(7)/y(38))^params(2)*T(12));
+    residual(16) = (y(59)/y(57)) - (T(12)*(params(8)/y(39))^params(2));
+    residual(17) = (y(56)) - ((1-params(3))*(y(21)+y(19)));
+    residual(18) = (y(57)) - ((1-params(3))*(y(22)+y(20)));
+    residual(19) = (y(64)^(-params(4))) - (params(5)*(1+y(60))*T(13));
+    residual(20) = (y(65)^(-params(4))) - (params(5)*(1+y(61))*T(14));
+    residual(21) = (y(62)) - ((1-params(3))*params(5)*T(15)*(y(97)+y(83)));
+    residual(22) = (y(63)) - ((1-params(3))*params(5)*T(16)*(y(98)+y(84)));
+    residual(23) = (y(64)) - (y(42)*params(13)+y(56)*y(48)-y(62)*y(54));
+    residual(24) = (y(65)) - (y(43)*params(14)+y(57)*y(49)-y(63)*y(55));
+    residual(25) = (y(68)) - (T(5)*y(64)/(T(8)*y(65)));
+    residual(26) = (y(69)) - (T(23)^(1/(1-params(1))));
+    residual(27) = (y(69)) - (y(68)*T(24));
+    residual(28) = (y(66)) - ((1-params(15))*1.0+params(15)*y(31)+x(1));
+    residual(29) = (y(67)) - (1.0*(1-params(16))+params(16)*y(32)+x(2));
+    residual(30) = (y(36)) - (T(2)*params(7));
+    residual(31) = (y(37)) - (T(2)*params(8));
+    residual(32) = (y(38)) - (T(31)^T(1));
+    residual(33) = (y(39)) - (T(36)^T(1));
+    residual(34) = (y(40)) - (y(38)/T(2));
+    residual(35) = (y(41)) - (y(39)/T(2));
+end
